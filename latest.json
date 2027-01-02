@@ -1,0 +1,8 @@
+{
+  "build": 45,
+  "version": "1.0.45",
+  "apk": "https://raw.githubusercontent.com/Addo0242/cika-releases/main/Cika-45.apk",
+  "sha256": "1972cc80cff83bbcd1713937ed0ac66e7d0c09b5854c884d5abb686b86ac86e6",
+  "notes": "Texts: if Android blocks SMS, a button takes you straight to Cika's settings and it turns on when you come back",
+  "date": "2027-01-02"
+}

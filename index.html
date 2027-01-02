@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get Cika for Android</title>
+<meta name="description" content="Plan every payday and see where your money goes. Your data stays on your phone.">
+<meta name="theme-color" content="#0d0a1a">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Get Cika for Android">
+<meta property="og:description" content="Plan every payday and see where your money goes. Your data stays on your phone.">
+<meta property="og:image" content="https://addo0242.github.io/cika-releases/icon-512.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(fonts/manrope-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(fonts/manrope-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(fonts/manrope-latin-800-normal.woff2) format("woff2")}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;font:16px/1.5 Manrope,system-ui,-apple-system,sans-serif;color:#f3f0ff;
+  background:#0d0a1a radial-gradient(120% 60% at 85% -10%,#3b1d8f 0%,rgba(59,29,143,.3) 35%,transparent 65%) no-repeat}
+main{max-width:440px;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 56px) 24px calc(env(safe-area-inset-bottom,0px) + 40px);text-align:center}
+img.icon{width:88px;height:88px;border-radius:22px;box-shadow:0 12px 40px rgba(124,58,237,.4)}
+h1{font-size:30px;line-height:1.15;margin:18px 0 6px;font-weight:800;letter-spacing:-.02em}
+.lead{margin:0 0 28px;color:#b9b1d6}
+.dl{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:999px;
+  font:800 18px Manrope,system-ui,sans-serif;color:#fff;text-decoration:none;background:linear-gradient(90deg,#b31fc6,#7c3aed)}
+.dl:active{transform:scale(.98)}
+.meta{margin:10px 0 0;color:#8e86ad;font-size:13px}
+.note{display:none;margin:14px 0 0;color:#ffd58a;font-size:14px}
+.note.show{display:block}
+ol{text-align:left;margin:40px 0 0;padding:0;list-style:none;counter-reset:s}
+ol li{counter-increment:s;display:flex;gap:14px;align-items:baseline;padding:10px 0;color:#d9d3ee}
+ol li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  font-size:13px;font-weight:800;background:rgba(139,92,246,.22);color:#ddd6fe;transform:translateY(-1px)}
+ol b{color:#fff}
+details{text-align:left;margin-top:32px;border-top:1px solid rgba(255,255,255,.08)}
+summary{cursor:pointer;list-style:none;padding:16px 0;color:#a59fc0;font-weight:700;font-size:15px;text-align:center}
+summary::-webkit-details-marker{display:none}
+details[open] summary{color:#f3f0ff}
+details p{margin:0 0 14px;color:#b9b1d6;font-size:14px}
+details b{color:#f3f0ff}
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon-192.png" alt="Cika app icon" width="88" height="88">
+  <h1>Cika</h1>
+  <p class="lead">Plan every payday. See where your money goes.</p>
+  <a class="dl" id="dl" href="Cika-45.apk" download="Cika-45.apk">Download for Android</a>
+  <p class="meta">Version 1.0.45 · 7.5 MB</p>
+  <p class="note" id="note">Open this page on your Android phone.</p>
+
+  <ol>
+    <li><span>Tap <b>Download</b>, then <b>Download anyway</b>.</span></li>
+    <li><span>Open the file. If asked, allow installs from Chrome.</span></li>
+    <li><span>Tap <b>Install</b>. If Play Protect asks, tap <b>Install anyway</b>.</span></li>
+  </ol>
+
+  <details>
+    <summary>Need help?</summary>
+    <p><b>Why the warnings?</b> Android shows them for any app from outside the Play Store. Cika isn't in the store yet.</p>
+    <p><b>Can't find the file?</b> Open the Files app, then Downloads.</p>
+    <p><b>"Restricted setting" when turning on texts?</b> Settings › Apps › Cika › ⋮ › Allow restricted settings.</p>
+    <p><b>Updates</b> come inside the app. Your data stays on your phone.</p>
+  </details>
+</main>
+<script>
+(function () {
+  fetch('latest.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+    var name = String(j.apk || '').split('/').pop();
+    if (!/^Cika-\d+\.apk$/.test(name)) return;
+    var a = document.getElementById('dl'); a.href = name; a.setAttribute('download', name);
+  }).catch(function () {});
+  if (!/Android/i.test(navigator.userAgent)) document.getElementById('note').className += ' show';
+})();
+</script>
+</body>
+</html>
